@@ -1,5 +1,5 @@
 const prefix = 'combat-cronometro-';
-const cacheName = prefix + 'v1';
+const cacheName = prefix + 'v2';
 const appFiles = ['./index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(appFiles)));
